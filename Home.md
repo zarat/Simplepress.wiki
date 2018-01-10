@@ -1,1 +1,1 @@
-See documentation at http://dev.simplepress.ml and an online demo at https://simplepress.ml
+For more info please refer to the [Developer Documentation](http://dev.simplepress.ml)
