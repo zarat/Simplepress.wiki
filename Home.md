@@ -1,1 +1,1 @@
-For more info please refer to the [Developer Documentation](http://dev.simplepress.ml)
+For more information please refer to the [online developer documentation](http://dev.simplepress.ml)
