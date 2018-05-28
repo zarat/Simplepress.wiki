@@ -1,0 +1,1 @@
+Theme Hooks sind Einstiegspunkte im Theme an denen man eigenen Code ausführen kann.
