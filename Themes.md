@@ -1,3 +1,7 @@
+SimplePress soll Themes unterstützen. Diese sollen in ZIP Archiven heruntergeladen und mit wenigen Klicks installiert werden können.
+
+# Theme Hooks
+
 Theme Hooks sind Einstiegspunkte im Theme an denen man eigenen Code ausführen kann. Dazu kann man in der Datei functions.php des Themes Funktionen definieren und an vorhandene Methoden binden.
 
 <pre>
