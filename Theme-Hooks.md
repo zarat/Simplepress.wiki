@@ -1,11 +1,16 @@
-Theme Hooks sind Einstiegspunkte im Theme an denen man eigenen Code ausführen kann. Dazu kann man in der Datei functions.php des Themes Funktionen definieren
+Theme Hooks sind Einstiegspunkte im Theme an denen man eigenen Code ausführen kann. Dazu kann man in der Datei functions.php des Themes Funktionen definieren und an vorhandene Methoden binden.
 
-`function before_setup_theme($theme) { 
-    // Funktionen direkt ausführen
+<pre>
+/** Mit der Uebergabe eines Parameters (z.B $theme) kann man auf das System/Theme zugreifen. */
+function my_custom_function($theme) {
+
+    /** Funktionen direkt ausführen */
     print('');
-    // Oder vorhandene Methoden aufrufen
-    $theme->do_something('');  
-}
-$this->add_action('theme_hook_name','before_setup_theme');`
 
-Damit wird die selbst definierte Funktion aufgerufen, sobald im Theme die Funktion theme_hook_name aufgerufen wird.
+    /** Oder in System/Theme vorhandene Methoden aufrufen */
+    $theme->do_something('');  
+
+}
+
+/** Die selbst definierte Funktion 'my_custom_function' aufrufen, wenn im System/Theme die Funktion 'hook_name' aufgerufen wird. */
+$this->add_action('hook_name','my_custom_function');</pre>
