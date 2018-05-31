@@ -1,1 +1,0 @@
-Hier wird der aktuelle Status der Entwicklung festgehalten.
