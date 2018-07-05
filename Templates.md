@@ -2,7 +2,7 @@ Für Archive können eigene Templates erstellt werden, indem das Standard Archiv
 
 <pre>archive.php</pre>
 
-kopiert und in "archive-<taxonomy>.php" umbenannt wird. Beispiel:
+kopiert und in "archive-[taxonomy_name].php" umbenannt wird. Beispiel:
 
 <pre>archive<b>-search</b>.php
 archive<b>-category</b>.php
