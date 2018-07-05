@@ -1,2 +1,2 @@
-# Dokumentation zur Verwendung von Simplepress
+# Simplepress Dokumentation
 
