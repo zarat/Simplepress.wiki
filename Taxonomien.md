@@ -19,15 +19,3 @@ gelöscht werden!
     echo "&lt;div class='sp-content-item-body'&gt;Kategorien: " . implode(&#039;, &#039;, $categories ) . "&lt;/div&gt;";
     unset($item_categories, $categories);
 }</pre>
-
-Für Archive können eigene Templates erstellt werden, indem das Standard Archiv 
-
-<pre>archive.php</pre>
-
-kopiert und in z.B
-
-<pre>archive<b>-search</b>.php
-archive<b>-category</b>.php
-archive<b>-tag</b>.php</pre>
-
-umbenannt wird.
