@@ -1,4 +1,4 @@
-Eigene Taxonomien kann man einfach über das Admin Interface anlegen. Ich habe zum Beispiel die Taxonomie tag angelegt. Im Template "sidebar.php" kann ich alle Katergorien anzeigen.
+Eigene Taxonomien kann man einfach über das Admin Interface anlegen. Eine vordefinierte Taxonomie ist "category". Im Template "sidebar.php" kann ich mit folgendem Code alle Kategorien anzeigen.
 
 <pre>if( $all_categories = $this-&gt;terms( &#039;category&#039; ) ) {
     foreach( $all_categories as $category ) { $categories[] = "&lt;a href=&#039;../?category=$category[id]&#039;&gt;$category[name]&lt;/a&gt;"; }
@@ -10,7 +10,7 @@ Die Links zeigen automatisch auf URIs, die das entsprechende Archiv anzeigen. Al
 
 ACHTUNG: Wird diese Funktion im Loop genutzt um z.B in einem Archiv zu jedem Item die zugehörenden Kategorien anzuzeigen, müssen die Variablen nach jeder Schleife mit Hilfe von
 
-`unset($categories)`
+<pre>unset($categories)</pre>
 
 gelöscht werden!
 
