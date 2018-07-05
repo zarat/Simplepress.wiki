@@ -8,7 +8,7 @@ Eigene Taxonomien kann man einfach über das Admin Interface anlegen. Eine vorde
 
 Die Links zeigen automatisch auf URIs, die das entsprechende Archiv anzeigen. Also alle Inhalte, die die selbe Taxonomie -> Term Relation aufweisen. Wird kein Term angegeben werden alle Inhalte angezeigt die zumindest die selbe Taxonomie haben.
 
-ACHTUNG: Wird diese Funktion im Loop genutzt um z.B in einem Archiv zu jedem Item die zugehörenden Kategorien anzuzeigen, müssen die Variablen nach jeder Schleife mit Hilfe von
+ACHTUNG: Wird diese Funktion im Loop genutzt um z.B <b>in einem Archiv zu jedem Item die zugehörenden Kategorien anzuzeigen</b>, müssen die Variablen nach jeder Schleife mit Hilfe von
 
 <pre>unset($categories)</pre>
 
