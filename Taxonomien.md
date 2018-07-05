@@ -2,7 +2,7 @@ Eigene Taxonomien kann man einfach über das Admin Interface anlegen. Ich habe z
 
 <pre>if( $all_categories = $this-&gt;terms( &#039;category&#039; ) ) {
     foreach( $all_categories as $category ) { $categories[] = "&lt;a href=&#039;../?category=$category[id]&#039;&gt;$category[name]&lt;/a&gt;"; }
-    echo "Kategorien: " . implode(&#039;, &#039;, $categories ) . " ";
+    echo "&lt;div class='sp-content-item-body'&gt;Kategorien: " . implode(&#039;, &#039;, $categories ) . "&lt;/div&gt;";
     unset($all_categories, $categories);
 }</pre>
 
