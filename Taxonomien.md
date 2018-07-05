@@ -16,6 +16,6 @@ gelöscht werden!
 
 <pre>if( $item_categories = $this-&gt;terms( &#039;category&#039;, $item[&#039;id&#039;] ) ) {
     foreach( $item_categories as $category ) { $categories[] = "&lt;a href=&#039;../?category=$category[id]&#039;&gt;$category[name]&lt;/a&gt;"; }
-    echo "<div class='sp-content-item-body'>Kategorien: " . implode(&#039;, &#039;, $categories ) . "</div>";
+    echo "&lt;div class='sp-content-item-body'&gt;Kategorien: " . implode(&#039;, &#039;, $categories ) . "&lt;/div&gt;";
     unset($item_categories, $categories);
 }</pre>
