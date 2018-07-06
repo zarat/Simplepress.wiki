@@ -1,5 +1,6 @@
 Taxonomien sollen Inhalte nach vorgegebenen Merkmalen gruppieren. Bereits eingebaute Taxonomien sind Inhaltstypen (type) und Kategorien (category), die standardmäßig beim Erstellen neuer Inhalte vergeben werden können. Derzeit funktionieren Taxonomien (noch) flach: einem Inhalt können mehrere Taxonomien vergeben werden, die wiederum jeweils mehrere Terme referenzieren können. In der Datenbank spielt sich das in 3 (nimmt man Item dazu dann 4) Tabellen ab.
-Tabelle: term
+
+### Tabelle: term
 
 In dieser Tabelle werden - wie der Name mehr oder weniger verrät - einfach nur die Terme definiert. Vielleicht bekommen sie in Zukunft weitere Attribute, im Moment nicht. Ich nehme als Beispiel
 
@@ -9,7 +10,7 @@ In dieser Tabelle werden - wie der Name mehr oder weniger verrät - einfach nur 
     Spezielles
     Wichtig
 
-Tabelle: term_taxonomy
+### Tabelle: term_taxonomy
 
 Hier wird die Taxonomie (Kategorie, Stichwort,...) eines Terms beschrieben. Beispiel
 
@@ -17,7 +18,7 @@ Hier wird die Taxonomie (Kategorie, Stichwort,...) eines Terms beschrieben. Beis
     category
     tag
 
-Tabelle: term_relation
+### Tabelle: term_relation
 
 Hier werden die Terme schließlich mit den Items referenziert. Also welche object_id welche term_id als relation_id hat. Klingt jetzt vielleicht etwas verworren macht das ganze aber sehr dynamisch.
 
