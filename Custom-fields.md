@@ -1,1 +1,0 @@
-Custom fields sind eine Möglichkeit Inhalten individuelle Eigenschaften zu verleihen.
