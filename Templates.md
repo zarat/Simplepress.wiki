@@ -1,4 +1,4 @@
-Für Archive können Templates erstellt werden, indem das Standard Archiv emplate
+Für Archive können Templates erstellt werden, indem das Standard "Archiv Template"
 
 <pre>archive.php</pre>
 
